@@ -8,5 +8,6 @@
     <overlay android:targetPackage="com.google.android.grilservice"
              android:targetName="GrilRadioCustomizable"
              android:isStatic="true"
-             android:priority="0" />
+             android:priority="0"
+             android:resourcesMap="@xml/overlays" />
 </manifest>

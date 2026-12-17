@@ -4,7 +4,9 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <!-- Transient taskbar (placeholders to compile in Launcher3 without Quickstep) -->
+    <!-- Transient taskbar -->
     <dimen name="transient_taskbar_stashed_height">24dp</dimen>
+
+    <!-- This is half of taskbar_button_space_inbetween -->
     <dimen name="taskbar_button_margin_split">68dp</dimen>
 </resources>

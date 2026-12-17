@@ -32,6 +32,7 @@ PRODUCT_COPY_FILES += \
 # Overlays
 PRODUCT_PACKAGES += \
     ConnectivityResourcesOverlayCometOverride \
+    DeviceAsWebcamZumapro \
     DMServiceOverlayVendorComet \
     FrameworkResOverlayProductComet \
     FrameworkResOverlayVendorComet \
